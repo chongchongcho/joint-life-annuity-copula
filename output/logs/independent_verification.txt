@@ -1,0 +1,5 @@
+[1] LC refit vs delivered tables: max abs diff a/b=4.97e-07, k_t=4.98e-07, diag=3.6e-07
+[2] Independent cohort survival recomputation vs tab_S_marginal: max abs diff=3e-06
+[3] Price recomputation from delivered S_marginal (copula pkg): max Copula diff=4.72e-07, independence diff=2.85e-07
+[4] Identity checks from delivered CSVs (rounded 6dp): sum(dk) err=8e-06, stage err=1e-06
+Independent verification finished.
