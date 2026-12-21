@@ -1,0 +1,16 @@
+\begin{table}[t]
+\centering
+\caption{Copula 参数化与生存尾部系数。早期期限对应估值路径上的高边际生存概率，后期期限对应低边际生存概率。}
+\label{tab:copula-design}
+\small
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{1.55cm}>{\centering\arraybackslash}p{3.25cm}cc>{\raggedright\arraybackslash}X}
+\toprule
+Copula 族 & 共同 $\tau$ 参数化 & $\lambda_L^S$ & $\lambda_U^S$ & 相依方向 \\
+\midrule
+Clayton & $\theta=2\tau/(1-\tau)$ & $0$ & $2^{-1/\theta}$ & 生存上尾；高生存概率期限 \\
+Gumbel & $\theta=1/(1-\tau)$ & $2-2^{1/\theta}$ & $0$ & 生存下尾；低生存概率期限 \\
+Frank & 求解 $\tau=1-\frac4\theta[1-D_1(\theta)]$ & $0$ & $0$ & 对称中央相依 \\
+Gaussian & $\rho=\sin(\pi\tau/2)$ & $0$ & $0$ & 椭圆、径向对称的中央相依 \\
+\bottomrule
+\end{tabularx}
+\end{table}

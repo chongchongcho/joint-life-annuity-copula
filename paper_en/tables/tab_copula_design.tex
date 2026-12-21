@@ -1,0 +1,16 @@
+\begin{table}[t]
+\centering
+\caption{Copula parameterization and survival-tail coefficients. Early durations correspond to high marginal survival probabilities on the valuation path; late durations correspond to low marginal survival probabilities.}
+\label{tab:copula-design}
+\small
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{1.65cm}>{\centering\arraybackslash}p{3.25cm}cc>{\raggedright\arraybackslash}X}
+\toprule
+Family & Common-$\tau$ parameterization & $\lambda_L^S$ & $\lambda_U^S$ & Dependence orientation \\
+\midrule
+Clayton & $\theta=2\tau/(1-\tau)$ & $0$ & $2^{-1/\theta}$ & Upper survival tail; high-survival durations \\
+Gumbel & $\theta=1/(1-\tau)$ & $2-2^{1/\theta}$ & $0$ & Lower survival tail; low-survival durations \\
+Frank & Solve $\tau=1-\frac4\theta[1-D_1(\theta)]$ & $0$ & $0$ & Symmetric central dependence \\
+Gaussian & $\rho=\sin(\pi\tau/2)$ & $0$ & $0$ & Elliptical, radially symmetric central dependence \\
+\bottomrule
+\end{tabularx}
+\end{table}

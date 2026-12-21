@@ -1,0 +1,24 @@
+\clearpage
+\section{Discussion, Limitations, and Actuarial Implications}
+
+\subsection{Interpretation of the non-monotone family spread}
+
+The non-monotone spread arises from the interaction of copula geometry, the survival path, and discounting. Each copula is evaluated along $(S_m(k),S_f(k))$, beginning at $(1,1)$ and ending near $(0.133,0.251)$ at age 95. The price adjustment aggregates the resulting probability differences with weights $v^k$. Changes in $\tau$ alter both the location and magnitude of annual family gaps, so the maximum total spread occurs at an intermediate dependence level in this contract.
+
+Clayton's upper survival-tail association generates relatively large joint survival probabilities through much of the high-survival portion of the path. As its parameter increases, these probabilities approach the upper Fr\'echet envelope over an expanding region, reducing the scope for further increases. The smaller Clayton increment between $\tau=0.6$ and $0.8$ is consistent with this diminishing marginal response. Frank, Gumbel, and Gaussian retain stronger growth over that interval, producing the observed convergence in total values. Gaussian's second-place ranking also reflects the contribution of central elliptical dependence along the evaluated path; asymptotic tail coefficients describe limiting behavior beyond the range reached by this 50-year contract.
+
+The Gumbel--Frank crossover provides a related duration effect. Gumbel emphasizes joint low-survival states, which receive limited weight during early policy years and become more relevant as the cohort ages. At higher $\tau$, this late-path strengthening is sufficient to raise its total value above Frank. The crossover and non-monotone spread are therefore linked manifestations of family-specific growth across the survival path.
+
+\subsection{Timing of annual and age-band adjustments}
+
+At contract inception, both marginal survival probabilities lie close to one and copula-induced probability differences are small. As the margins move into the interior of the unit square, family geometry produces larger annual differences. Discounting then reduces the value of distant payments, shifting the $d_k$ peaks several years earlier than the $\delta_k$ peaks. This explains the distinct peak ages reported in Figure~\ref{fig:annual}.
+
+Tail orientation governs relative allocations across families. Clayton assigns a larger share to early and middle age bands, while Frank and Gumbel assign larger shares to the oldest band. Absolute increments remain concentrated at advanced ages for all four families because the survival boundary restricts early differences. The contrast with baseline value is economically important: the final two age bands carry 12.8228\% of independent value but absorb 58.6149\%--81.1213\% of the increments at $\tau=0.4$. Dependence assumptions consequently have their greatest proportional effect on late-duration reserves and distant projected cash flows, where baseline expected payments are comparatively small.
+
+The convergence of age allocations at high $\tau$ adds a further dimension to the price results. Total values and age distributions both become closer for some families, although their annual paths retain different peak timings. Annual and age-band measures therefore provide complementary information for reserve sensitivity analysis.
+
+\subsection{Scope and actuarial implications}
+
+The quantitative scope is defined by the data, mortality projection, copula class, and contract design. HMD aggregate rates support sex-specific marginal estimation, while couple-level calibration requires paired observations with censoring information. The mortality basis uses central first-component Lee--Carter projections with fixed random-walk drift; parameter uncertainty, forecast intervals, and stochastic mortality risk would broaden the valuation range. Four static copulas represent selected tail and central geometries, leaving common-shock models, time-varying dependence, and dynamic bereavement mechanisms for model extensions. Finally, the numerical rankings apply to two entrants aged 45, a 50-year term, Australian projected margins, unit benefits, and a 3\% discount rate.
+
+For actuarial implementation, a scenario matrix can report family, parameter, Kendall's $\tau$, total value, annual increments, and age-band shares as an integrated set of sensitivity measures. Paired-life estimation and goodness-of-fit assessment provide the route to a best-estimate basis when suitable histories are available. The appropriate reserve margin also depends on contract status: positive dependence increases joint-life value, whereas the last-survivor payment probability adjusts in the opposite direction. Recalculation for other populations and contract terms keeps the sensitivity analysis aligned with the liability being valued.

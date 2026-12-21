@@ -1,0 +1,94 @@
+\documentclass[UTF8,11pt,a4paper,fontset=none]{ctexart}
+
+% 中文完整译稿：采用 XeLaTeX，所有资源均使用相对路径。
+\usepackage{fontspec}
+\setmainfont{NimbusRoman}[
+  Path=fonts/,
+  Extension=.otf,
+  UprightFont=*-Regular,
+  BoldFont=*-Bold,
+  ItalicFont=*-Italic,
+  BoldItalicFont=*-BoldItalic]
+\setsansfont{NimbusSans}[
+  Path=fonts/,
+  Extension=.otf,
+  UprightFont=*-Regular,
+  BoldFont=*-Bold,
+  ItalicFont=*-Italic,
+  BoldItalicFont=*-BoldItalic]
+\setCJKmainfont{Noto Serif CJK SC}
+\setCJKsansfont{Noto Sans CJK SC}
+\setCJKmonofont{Noto Sans Mono CJK SC}
+\usepackage{amsmath,amssymb,bm}
+\usepackage{unicode-math}
+\setmathfont{Latin Modern Math}        % 开放式矢量数学字体，避免平台字体依赖
+\usepackage{booktabs,array,tabularx,multirow}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage[font=small,labelfont=bf,labelsep=period]{caption}
+\usepackage{setspace}
+\usepackage{geometry}
+\usepackage{fancyhdr}
+\usepackage{xcolor}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=blue!35!black,citecolor=blue!45!black,
+  urlcolor=blue!45!black,pdfauthor={郭轩冲等},
+  pdftitle={不同Copula结构下的联合生存年金估值}]{hyperref}
+
+\geometry{left=2.5cm,right=2.5cm,top=2.5cm,bottom=2.5cm,headsep=0.55cm}
+\onehalfspacing
+\setlength{\parindent}{2em}
+\setlength{\parskip}{0pt}
+\setlength{\emergencystretch}{2em}
+\renewcommand{\arraystretch}{1.12}
+\captionsetup{width=0.96\linewidth}
+\ctexset{
+  section={format=\Large\bfseries,beforeskip=1.2em,afterskip=0.7em},
+  subsection={format=\large\bfseries,beforeskip=1.0em,afterskip=0.55em}
+}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small 联合生存年金估值}
+\fancyhead[R]{\small 精算研究报告}
+\fancyfoot[C]{\thepage}
+\setlength{\headheight}{14pt}
+
+\newcommand{\SF}{S}
+\newcommand{\CS}{\widehat{C}}
+\newcommand{\Ind}{\mathrm{ind}}
+\newcommand{\APV}{\mathrm{APV}}
+\newcommand{\ddotann}{\ddot{a}}
+\newcommand{\tauK}{\tau}
+\DeclareMathOperator{\Var}{Var}
+\DeclareMathOperator{\RMSE}{RMSE}
+
+\begin{document}
+
+\vspace*{1.15cm}
+\begin{center}
+  {\Large\bfseries 不同 Copula 结构下的联合生存年金估值：\\ 价格水平与年龄分解\par}
+  \vspace{0.85em}
+  {\small 精算研究报告\par}
+  \vspace{0.9em}
+  {\normalsize 郭轩冲 \quad 刘正坤 \quad 岳签铭 \quad 曹喆\\
+   马强 \quad 陈劭泽 \quad 张奕 \quad 吴昊\par}
+  \vspace{0.55em}
+  {\small 2026 年 12 月\par}
+\end{center}
+\vspace{0.65em}
+
+\input{sections/00_abstract}
+\input{sections/01_introduction}
+\input{sections/02_literature_review}
+\input{sections/02_methodology}
+\input{sections/03_data}
+\input{sections/04_results}
+\input{sections/05_discussion}
+\input{sections/06_conclusion}
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\end{document}

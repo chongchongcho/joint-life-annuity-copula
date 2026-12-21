@@ -1,0 +1,15 @@
+\section{Data and Experimental Design}
+
+\subsection{Mortality data and preprocessing}
+
+The analysis uses the Human Mortality Database (HMD) Australian period $1\times1$ death-rate file, covering calendar years 1921--2021 and single ages 0--109 with a terminal age 110+ category \citep{HMD2026,Barbieri2015}. The source contains 11,211 age--year rows and separate female, male, and total series. Female and male rates enter the analysis. Removing the open-age category leaves 11,110 rows; restricting the fitting range to ages 0--100 produces a balanced panel of $101\times101=10{,}201$ observations for each sex. The fitting panel contains complete positive rates for both sexes. Source entries with missing or zero values occur above age 100 and lie outside the estimation range.
+
+The year 2021 is the observation anchor. The models project 2022--2071, while annuity survival through $k=50$ uses the 2021 observation and forecasts through 2070. Fitting and forecasting are performed separately by sex. The first policy year uses $(x,t)=(45,2021)$, followed by $(46,2022)$, preserving the cohort construction in Equation \eqref{eq:cohort}.
+
+\subsection{Contract and dependence scenarios}
+
+Both annuitants are aged 45 at inception. The temporary joint-life annuity-due has a 50-year term, unit annual benefit, and a fixed 3\% annual discount rate. Independence supplies the valuation benchmark. Each copula family is evaluated at $\tau\in\{0.2,0.4,0.6,0.8\}$, giving $1+4\times4=17$ scenarios. The $\tau=0.8$ cases represent strong-dependence stress scenarios.
+
+HMD fields provide age, year, sex, and aggregate mortality rates. Couple identifiers, joint death times, and couple-level censoring histories are unavailable. Marginal mortality is estimated from the panel, while Kendall's $\tau$ and copula family are scenario inputs. The experiment therefore measures valuation sensitivity conditional on projected margins. Statistical calibration of a best-estimate dependence basis requires paired-life observations, as illustrated by Frees et al. and Luciano et al. \citep{Frees1996,Luciano2008}.
+
+All scenarios use a single saved marginal-survival table. The R implementation evaluates the four copulas, computes annual and age-band contributions, and produces the complete set of tables and figures used in the analysis.

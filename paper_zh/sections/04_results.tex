@@ -1,0 +1,57 @@
+\section{实证结果}
+
+\subsection{边际死亡率预测}
+
+Lee--Carter 第一成分解释了女性去年龄均值后对数死亡率变异的 93.70\%，以及男性的 91.01\%（表~\ref{tab:lc}）。男女估计漂移均为负，意味着中心随机游走预测下死亡率将持续改善。所得队列生存曲线见图~\ref{fig:survival}。85 岁（$k=40$）时，女性与男性的边际生存概率分别为 0.702961 和 0.558108；95 岁时分别为 0.251458 和 0.132730。相应的独立联合生存概率分别为 0.392328 和 0.033376。这些边际概率定义了所有相依情景的估值路径。
+
+\input{tables/tab_lc}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.78\textwidth]{figures/fig_surv_marginal.pdf}
+\caption{自 45 岁起的分性别预测队列生存概率。“年龄--年份”对角线构造纳入了 2021--2070 年的死亡率改善。}
+\label{fig:survival}
+\end{figure}
+
+\subsection{年金价值与族间价差}
+
+表~\ref{tab:price} 列示精算现值及相对独立基准的百分比增幅。所有正相依情景均提高联合生存年金价值，增幅从 $\tau=0.2$ 时 Gumbel 的 1.139\% 到 $\tau=0.8$ 时 Clayton 的 6.384\%。Clayton 在整个网格上估值最高，Gaussian 位列第二。Gumbel 在 $\tau=0.2$ 与 $0.4$ 时低于 Frank，随后在 $\tau=0.6$ 与 $0.8$ 时超过 Frank。
+
+四个 $\tau$ 水平下，最高族值与最低族值之差分别为 0.198149、0.345126、0.348081 和 0.218771，相当于独立价值的 0.920\%、1.603\%、1.617\% 和 1.016\%。最大值出现在 $\tau=0.6$。从 $\tau=0.6$ 到 $0.8$，Clayton 价值增加 0.166115，Frank、Gumbel 和 Gaussian 分别增加 0.295425、0.350646 和 0.320780。增量差异使最强相依水平下的族间差距收窄。图~\ref{fig:price} 展示了价格路径及变化的差距。
+
+\input{tables/tab_price}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.84\textwidth]{figures/fig_tau_price.pdf}
+\caption{不同 Copula 族与 Kendall's $\tau$ 下的联合生存年金精算现值。水平虚线表示独立基准。}
+\label{fig:price}
+\end{figure}
+
+\subsection{年度给付价值与贴现增量}
+
+年度分解定位总价格调整的来源。在独立基准下，贴现给付价值 $v^kp_k^{\Ind}$ 从 45 岁的 1 降至 65 岁的 0.488895、75 岁的 0.297603、85 岁的 0.120271 和 94 岁的 0.012091。当 $\tau=0.4$ 时，85 岁的总给付价值分别为 Clayton 的 0.151139、Frank 的 0.148668、Gumbel 的 0.144550 和 Gaussian 的 0.146728。图~\ref{fig:annual}A 将这些总价值与独立年度基准进行比较。
+
+超额生存概率 $\delta_k$ 分别在 Clayton、Frank、Gumbel 和 Gaussian 的 86、88、90 和 88 岁达到最大。贴现使 $d_k$ 峰值移至 83、87、88 和 86 岁，峰值分别为 0.031467、0.029196、0.025745 和 0.026746。图~\ref{fig:annual}B 展示了相应形态：Clayton 的贴现增量较早发展，Frank 与 Gumbel 较晚达到最大，Gaussian 处于中间位置。两个面板共同区分年度年金价值水平与相依增量的影响。
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.91\textwidth]{figures/fig_annual_decomp.pdf}
+\caption{$\tau=0.4$ 时的年度估值分解。面板 A 展示独立基准与四个 Copula 族的贴现年度给付价值 $v^kp_k$；面板 B 展示相对独立基准的贴现增量 $d_k=v^k(p_k^C-p_k^{\Ind})$。}
+\label{fig:annual}
+\end{figure}
+
+\subsection{不同相依水平下的年龄组分配}
+
+独立基准将价值集中于合同早期。45--54 岁与 55--64 岁分别包含独立精算现值的 40.2287\% 和 28.3245\%，75--84 岁与 85--94 岁分别包含 10.0945\% 和 2.7284\%（表~\ref{tab:stage}）。相依增量则显著偏向后期。当 $\tau=0.4$ 时，最后两个年龄组分别包含 Clayton 的 58.6149\%、Frank 的 81.1213\%、Gumbel 的 77.2807\% 和 Gaussian 的 71.2743\%。仅最高年龄组的占比依次为 25.0504\%、44.0882\%、43.6458\% 和 36.8564\%。
+
+图~\ref{fig:stage} 展示了不同年龄组分配随相依水平的系统变化。随着 $\tau$ 从 0.2 上升至 0.8，Clayton 最高年龄组占比从 24.3752\% 上升至 30.4694\%；Frank 从 46.3527\% 降至 36.8739\%，Gumbel 从 48.0893\% 降至 34.3348\%，Gaussian 从 39.7631\% 降至 32.3702\%。高 $\tau$ 下各族年龄分配更加接近，Clayton 仍保持最小的最高年龄组占比。
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.80\textwidth]{figures/fig_stage_contrib.pdf}
+\caption{相依性引致的贴现价格增量在到达年龄组之间的分配。每个面板中，同一族各柱合计为 100\%。}
+\label{fig:stage}
+\end{figure}
+
+\input{tables/tab_stage}

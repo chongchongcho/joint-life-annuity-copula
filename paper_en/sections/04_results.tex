@@ -1,0 +1,57 @@
+\section{Empirical Results}
+
+\subsection{Marginal mortality projections}
+
+The first Lee--Carter component explains 93.70\% of the centered log-rate variation for females and 91.01\% for males (Table~\ref{tab:lc}). Estimated drifts are negative for both sexes, implying continued mortality improvement under the central random-walk projection. Figure~\ref{fig:survival} shows the resulting cohort survival curves. At age 85 ($k=40$), female and male marginal probabilities are 0.702961 and 0.558108; by age 95 they are 0.251458 and 0.132730. The corresponding independent joint probabilities are 0.392328 and 0.033376. These margins define the valuation path used in every dependence scenario.
+
+\input{tables/tab_lc}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.78\textwidth]{figures/fig_surv_marginal.pdf}
+\caption{Projected sex-specific cohort survival from age 45. The diagonal age--year construction incorporates mortality improvement over 2021--2070.}
+\label{fig:survival}
+\end{figure}
+
+\subsection{Annuity values and cross-family spreads}
+
+Table~\ref{tab:price} reports actuarial present values and percentage increases over independence. Every positive-dependence scenario raises the joint-life annuity value, with increases ranging from 1.139\% for Gumbel at $\tau=0.2$ to 6.384\% for Clayton at $\tau=0.8$. Clayton has the highest value throughout the grid and Gaussian ranks second. Gumbel lies below Frank at $\tau=0.2$ and $0.4$, then exceeds Frank at $\tau=0.6$ and $0.8$.
+
+The spread between the highest and lowest family values is 0.198149, 0.345126, 0.348081, and 0.218771 across the four $\tau$ levels, equivalent to 0.920\%, 1.603\%, 1.617\%, and 1.016\% of independent value. The maximum occurs at $\tau=0.6$. Between $\tau=0.6$ and $0.8$, Clayton value increases by 0.166115, compared with 0.295425 for Frank, 0.350646 for Gumbel, and 0.320780 for Gaussian. These differential increments narrow the family gap at the strongest dependence level. Figure~\ref{fig:price} displays the price paths and the changing gaps.
+
+\input{tables/tab_price}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.84\textwidth]{figures/fig_tau_price.pdf}
+\caption{Joint-life annuity actuarial present values across copula families and Kendall's $\tau$. The dashed horizontal line denotes independence.}
+\label{fig:price}
+\end{figure}
+
+\subsection{Annual payment values and discounted increments}
+
+Annual decomposition locates the source of the total price adjustments. Under independence, the discounted payment value $v^kp_k^{\Ind}$ declines from 1 at age 45 to 0.488895 at age 65, 0.297603 at age 75, 0.120271 at age 85, and 0.012091 at age 94. At $\tau=0.4$ and age 85, the corresponding total payment values are 0.151139 for Clayton, 0.148668 for Frank, 0.144550 for Gumbel, and 0.146728 for Gaussian. Figure~\ref{fig:annual}A compares these total values with the independent annual benchmark.
+
+The excess survival probability $\delta_k$ reaches its maximum at ages 86, 88, 90, and 88 for Clayton, Frank, Gumbel, and Gaussian, respectively. Discounting shifts the $d_k$ peaks to ages 83, 87, 88, and 86, with peak values 0.031467, 0.029196, 0.025745, and 0.026746. Figure~\ref{fig:annual}B shows the resulting shapes: Clayton's discounted increment develops earlier, Frank and Gumbel reach their maxima later, and Gaussian occupies an intermediate position. The two panels together separate the level of annual annuity value from the incremental effect of dependence.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.91\textwidth]{figures/fig_annual_decomp.pdf}
+\caption{Annual valuation decomposition at $\tau=0.4$. Panel A shows discounted annual payment values $v^kp_k$ for independence and four copula families. Panel B shows discounted increments $d_k=v^k(p_k^C-p_k^{\Ind})$ over independence.}
+\label{fig:annual}
+\end{figure}
+
+\subsection{Age-band allocation across dependence levels}
+
+The independent benchmark concentrates value early in the contract. Ages 45--54 and 55--64 contain 40.2287\% and 28.3245\% of independent actuarial present value, while ages 75--84 and 85--94 contain 10.0945\% and 2.7284\% (Table~\ref{tab:stage}). The dependence increments follow a substantially later distribution. At $\tau=0.4$, the final two bands contain 58.6149\% for Clayton, 81.1213\% for Frank, 77.2807\% for Gumbel, and 71.2743\% for Gaussian. In the oldest band alone, the shares are 25.0504\%, 44.0882\%, 43.6458\%, and 36.8564\%, respectively.
+
+Figure~\ref{fig:stage} reveals systematic changes across dependence levels. As $\tau$ rises from 0.2 to 0.8, the oldest-band share increases from 24.3752\% to 30.4694\% for Clayton. Over the same grid, it declines from 46.3527\% to 36.8739\% for Frank, from 48.0893\% to 34.3348\% for Gumbel, and from 39.7631\% to 32.3702\% for Gaussian. The age allocations consequently become closer at high $\tau$, with Clayton retaining the smallest oldest-band share.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.80\textwidth]{figures/fig_stage_contrib.pdf}
+\caption{Distribution of discounted dependence-induced price increments across attained-age bands. Within each panel, columns sum to 100\% for each family.}
+\label{fig:stage}
+\end{figure}
+
+\input{tables/tab_stage}
